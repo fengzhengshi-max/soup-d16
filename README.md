@@ -1,8 +1,8 @@
 # Soup Rescue in Twenty Minutes
 
-![GitHub stars](https://img.shields.io/github/stars/fengzhengshi-max/soup-d16?style=flat)
-![GitHub forks](https://img.shields.io/github/forks/fengzhengshi-max/soup-d16?style=flat)
-![GitHub last commit](https://img.shields.io/github/last-commit/fengzhengshi-max/soup-d16?style=flat)
+[![make.fun · u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![rank](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/fengzhengshi-max/soup-d16/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![reward](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/fengzhengshi-max/soup-d16/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
 
 A tiny program that writes one short rescue plan for a full pot of
 oversalted vegetable soup when guests arrive in twenty minutes.
